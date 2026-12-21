@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exposome Navigator: Chemical Limits in Water and Food</title>
+<meta name="description" content="Food-additive approvals and drinking-water limits compared across the US, EU, Canada, UK and WHO, with a primary-source citation for every value.">
+<link rel="canonical" href="https://exposome.opensourcemed.info/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["Organization", "NGO"], "@id": "https://opensourcemed.info/#org", "name": "Open Source Medicine Foundation", "legalName": "Open Source Medicine Foundation Inc.", "alternateName": "OSMF", "url": "https://opensourcemed.info/", "logo": {"@type": "ImageObject", "url": "https://opensourcemed.info/assets/img/osmf-logo.png", "width": 7632, "height": 2550}, "image": "https://opensourcemed.info/assets/img/osmf-logo.png", "description": "Open Source Medicine Foundation Inc. is a Wyoming nonprofit corporation building free, open data tools for medicine where every number links to its source: Vaccine Data Navigator, OpenPV, Research Tracker and Exposome Navigator. All data is CC BY 4.0 and corrections are logged publicly.", "foundingDate": "2023", "founder": {"@id": "https://opensourcemed.info/#matt"}, "address": {"@type": "PostalAddress", "streetAddress": "30 N Gould St # 56711", "addressLocality": "Sheridan", "addressRegion": "WY", "postalCode": "82801", "addressCountry": "US"}, "email": "mhalma@opensourcemed.info", "knowsAbout": ["Post-acute COVID-19 vaccination syndrome (PACVS)", "Long COVID", "ME/CFS", "Drug repurposing", "Pharmacovigilance", "Vaccine safety data", "Biomarkers", "Environmental health", "Open data"], "sameAs": ["https://www.wikidata.org/wiki/Q140370658", "https://www.linkedin.com/company/open-source-medicine-foundation/", "https://opensourcemed.substack.com/", "https://www.brownbook.net/business/56210555/open-source-medicine-foundation-inc", "https://vaccinedatanavigator.org/", "https://open-pv.org/", "https://research.opensourcemed.info/", "https://exposomenavigator.org/", "https://physiologicalfitnesslandscape.com/", "https://pacvsresearchsummit.com/"]}, {"@type": "Person", "@id": "https://opensourcemed.info/#matt", "name": "Matthew Halma", "alternateName": "Matthew T. J. Halma", "jobTitle": "Executive Director", "url": "https://opensourcemed.info/authors/matthew-halma.html", "worksFor": {"@id": "https://opensourcemed.info/#org"}, "sameAs": ["https://www.wikidata.org/wiki/Q140370642", "https://orcid.org/0000-0003-2487-0636", "https://x.com/MatthewHalma", "https://www.linkedin.com/in/matthew-halma-93915993/", "https://scholar.google.com/citations?user=6vJfBFsAAAAJ", "https://www.researchgate.net/profile/Matthew-Halma"]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Exposome Navigator: Chemical Limits in Water and Food", "description": "Food-additive approvals and drinking-water limits compared across the US, EU, Canada, UK and WHO, with a primary-source citation for every value.", "url": "https://exposome.opensourcemed.info/", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "creator": {"@id": "https://opensourcemed.info/#org"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://exposome.opensourcemed.info/data/v0.7.0/csv/limits.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://exposome.opensourcemed.info/data/v0.7.0/json/limits.json"}, {"@type": "DataDownload", "encodingFormat": "application/x-sqlite3", "contentUrl": "https://exposome.opensourcemed.info/data/v0.7.0/open_exposures.sqlite"}], "keywords": ["exposome", "drinking water limits", "food additives", "regulatory limits", "open data"], "variableMeasured": ["jurisdiction", "medium", "limit type", "value", "status", "source citation"], "datePublished": "2026-12-15"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the exposome?", "acceptedAnswer": {"@type": "Answer", "text": "The exposome is the set of environmental exposures a person meets over a lifetime, and how they relate to health. This tool covers the regulatory side of it: published legal limits and authorisation status for chemicals in drinking water, food, pesticides and outdoor air."}}, {"@type": "Question", "name": "Which jurisdictions are compared?", "acceptedAnswer": {"@type": "Answer", "text": "Drinking-water limits come from the US EPA, the EU Drinking Water Directive, Health Canada, the Drinking Water Inspectorate for England (and Wales) and the WHO guidelines. Food-additive status is on file for the EU, Great Britain, the United States and Canada, with acceptable daily intakes from FAO/WHO JECFA and EFSA."}}, {"@type": "Question", "name": "Where do the numbers come from?", "acceptedAnswer": {"@type": "Answer", "text": "Every value was captured by pattern from a primary regulatory document (regulations, official guidelines and official databases), and each row on every page links to that document with the access date."}}]}</script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#12263A">
+<meta property="og:image" content="/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="/assets/og-image.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Exposome Navigator">
+<meta property="og:url" content="https://exposome.opensourcemed.info/">
+<meta property="og:title" content="Exposome Navigator: Chemical Limits in Water and Food">
+<meta property="og:description" content="Food-additive approvals and drinking-water limits compared across the US, EU, Canada, UK and WHO, with a primary-source citation for every value.">
+<meta name="twitter:title" content="Exposome Navigator: Chemical Limits in Water and Food">
+<meta name="twitter:description" content="Food-additive approvals and drinking-water limits compared across the US, EU, Canada, UK and WHO, with a primary-source citation for every value.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;700&display=swap">
+<link rel="stylesheet" href="/tokens.css?v=0.7.0c1">
+<link rel="stylesheet" href="/site.css?v=0.7.0c1">
+<link rel="alternate" type="application/rss+xml" title="Exposome Navigator updates" href="/feed.xml">
+<script>try{if(localStorage.getItem("en-hc")==="1")document.documentElement.classList.add("vdn-hc")}catch(e){}</script>
+<script src="/site.js?v=0.7.0c1" defer data-gtm="GTM-5CSGXPJF"></script>
+<script type="application/ld+json" id="app-jsonld">{"@context": "https://schema.org", "@type": "WebApplication", "@id": "https://exposome.opensourcemed.info/#app", "name": "Exposome Navigator", "url": "https://exposome.opensourcemed.info/", "description": "Exposome Navigator is a searchable database of environmental chemical exposures.", "applicationCategory": "ReferenceApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "inLanguage": "en", "license": "https://creativecommons.org/licenses/by/4.0/", "softwareVersion": "0.7.0", "dateModified": "2026-12-10", "isPartOf": {"@id": "https://exposome.opensourcemed.info/#website"}, "creator": {"@id": "https://opensourcemed.info/#org"}, "publisher": {"@id": "https://opensourcemed.info/#org"}, "maintainer": {"@id": "https://opensourcemed.info/#org"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="util"><div class="in"><a href="https://opensourcemed.info" target="_blank" rel="noopener">An initiative of the Open Source Medicine Foundation &mdash; opensourcemed.info</a></div></div>
+<nav class="site-nav" aria-label="Main"><div class="in"><a class="brand" href="/"><picture><source media="(min-width: 768px)" srcset="/assets/logo/exposome-logo.svg" width="230" height="36"><img src="/assets/logo/exposome-mark.svg" alt="Exposome Navigator" width="36" height="36"></picture></a><div class="nav-links"><div class="nav-dropdown"><button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-haspopup="true">Drinking water</button><div class="nav-dropdown-menu"><a class="nav-dropdown-item" href="/drinking-water/">Limits compared<span>Five regulators side by side</span></a><a class="nav-dropdown-item" href="/compare/">Lowest and highest<span>Who sets the lowest limit in force</span></a><a class="nav-dropdown-item" href="/families/pfas/">PFAS<span>PFOA, PFOS and related substances</span></a><a class="nav-dropdown-item" href="/families/disinfection-by-products/">Disinfection by-products<span>Trihalomethanes, haloacetic acids, bromate</span></a><a class="nav-dropdown-item" href="/families/metals-and-inorganic-ions/">Metals, fluoride and nitrate<span>Arsenic, lead, cadmium, mercury, fluoride</span></a></div></div><div class="nav-dropdown"><button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-haspopup="true">Food</button><div class="nav-dropdown-menu"><a class="nav-dropdown-item" href="/food-additives/">Food additives<span>Status in four jurisdictions and JECFA ADIs</span></a><a class="nav-dropdown-item" href="/label-check/">Check an ingredient list<span>Paste a label, see each additive&#x27;s status</span></a><a class="nav-dropdown-item" href="/us-eu/">US and EU lists compared<span>What is on one list and not the other</span></a><a class="nav-dropdown-item" href="/pesticides/">Pesticides<span>EU approval and residue limits</span></a><a class="nav-dropdown-item" href="/children/">Children&#x27;s food<span>Lead, cadmium and arsenic limits</span></a><a class="nav-dropdown-item" href="/families/">All families<span>Browse by chemical family</span></a></div></div><a href="/air/">Air</a><div class="nav-dropdown"><button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-haspopup="true">Measured levels</button><div class="nav-dropdown-menu"><a class="nav-dropdown-item" href="/measured/">Measured levels<span>What monitoring found in water and food</span></a><a class="nav-dropdown-item" href="/air/#modelled">Modelled air toxics<span>EPA&#x27;s estimates by state, kept apart</span></a><a class="nav-dropdown-item" href="/water-systems/">Look up a water system<span>PFAS results reported to EPA, by ZIP code</span></a><a class="nav-dropdown-item" href="/biomonitoring/">Levels in people<span>How often found in blood and urine (NHANES)</span></a></div></div><div class="nav-dropdown"><button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-haspopup="true">Other exposures</button><div class="nav-dropdown-menu"><a class="nav-dropdown-item" href="/workplace/">Workplace air<span>US OSHA limits for substances on file</span></a><a class="nav-dropdown-item" href="/packaging/">Food packaging<span>EU plastic food-contact list and migration limits</span></a><a class="nav-dropdown-item" href="/cosmetics/">Cosmetics<span>Which EU annex lists a substance</span></a></div></div><a href="/health-effects/">Health effects</a><div class="nav-dropdown"><button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-haspopup="true">Policy</button><div class="nav-dropdown-menu"><a class="nav-dropdown-item" href="/policy/federal/">Federal timeline<span>FDA, EPA and HHS rules and proposals</span></a><a class="nav-dropdown-item" href="/policy/states/">State laws<span>Dyes, additives, labels and fluoride</span></a><a class="nav-dropdown-item" href="/claims/">Claim checks<span>Statements beside the records</span></a><a class="nav-dropdown-item" href="/jurisdictions/">Jurisdictions<span>US, EU, Canada, UK, WHO</span></a></div></div><div class="nav-dropdown"><button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-haspopup="true">Data</button><div class="nav-dropdown-menu"><a class="nav-dropdown-item" href="/data/">Download the data<span>CSV, JSON and SQLite</span></a><a class="nav-dropdown-item" href="/api/">API<span>One JSON file per substance</span></a><a class="nav-dropdown-item" href="/whats-new/">What changed in the data<span>Rows added and removed in this release</span></a><a class="nav-dropdown-item" href="/changelog/">Changelog<span>What changed and when</span></a><a class="nav-dropdown-item" href="/glossary/">Glossary<span>Terms in plain language</span></a></div></div><div class="nav-dropdown"><button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-haspopup="true">About</button><div class="nav-dropdown-menu"><a class="nav-dropdown-item" href="/how-to-use/">How to use this site<span>Where to look things up, in practice</span></a><a class="nav-dropdown-item" href="/about/">About and methodology<span>How pages are built, and their limits</span></a><a class="nav-dropdown-item" href="/corrections/">Corrections<span>Report an error</span></a><a class="nav-dropdown-item" href="/privacy/">Privacy<span>Analytics and cookie choices</span></a></div></div><form class="nav-search" role="search" action="/search/" method="get" data-search="1"><label class="sr-only" for="nav-q">Search this site</label><input class="nav-search-input" id="nav-q" name="q" type="search" placeholder="Search chemicals…" autocomplete="off"><div class="nav-search-results" hidden></div></form></div><button type="button" class="nav-burger" aria-expanded="false" aria-controls="drawer">Menu</button></div></nav>
+<div class="mobile-nav-backdrop" hidden></div><div class="mobile-nav-drawer" id="drawer" hidden aria-label="Menu"><button type="button" class="drawer-close">Close</button><form class="nav-search" role="search" action="/search/" method="get" data-search="1"><label class="sr-only" for="drawer-q">Search this site</label><input class="nav-search-input" id="drawer-q" name="q" type="search" placeholder="Search chemicals…" autocomplete="off"><div class="nav-search-results" hidden></div></form><h2>Drinking water</h2><a href="/drinking-water/">Limits compared<span>Five regulators side by side</span></a><a href="/compare/">Lowest and highest<span>Who sets the lowest limit in force</span></a><a href="/families/pfas/">PFAS<span>PFOA, PFOS and related substances</span></a><a href="/families/disinfection-by-products/">Disinfection by-products<span>Trihalomethanes, haloacetic acids, bromate</span></a><a href="/families/metals-and-inorganic-ions/">Metals, fluoride and nitrate<span>Arsenic, lead, cadmium, mercury, fluoride</span></a><h2>Food</h2><a href="/food-additives/">Food additives<span>Status in four jurisdictions and JECFA ADIs</span></a><a href="/label-check/">Check an ingredient list<span>Paste a label, see each additive&#x27;s status</span></a><a href="/us-eu/">US and EU lists compared<span>What is on one list and not the other</span></a><a href="/pesticides/">Pesticides<span>EU approval and residue limits</span></a><a href="/children/">Children&#x27;s food<span>Lead, cadmium and arsenic limits</span></a><a href="/families/">All families<span>Browse by chemical family</span></a><a href="/air/">Air</a><h2>Measured levels</h2><a href="/measured/">Measured levels<span>What monitoring found in water and food</span></a><a href="/air/#modelled">Modelled air toxics<span>EPA&#x27;s estimates by state, kept apart</span></a><a href="/water-systems/">Look up a water system<span>PFAS results reported to EPA, by ZIP code</span></a><a href="/biomonitoring/">Levels in people<span>How often found in blood and urine (NHANES)</span></a><h2>Other exposures</h2><a href="/workplace/">Workplace air<span>US OSHA limits for substances on file</span></a><a href="/packaging/">Food packaging<span>EU plastic food-contact list and migration limits</span></a><a href="/cosmetics/">Cosmetics<span>Which EU annex lists a substance</span></a><a href="/health-effects/">Health effects</a><h2>Policy</h2><a href="/policy/federal/">Federal timeline<span>FDA, EPA and HHS rules and proposals</span></a><a href="/policy/states/">State laws<span>Dyes, additives, labels and fluoride</span></a><a href="/claims/">Claim checks<span>Statements beside the records</span></a><a href="/jurisdictions/">Jurisdictions<span>US, EU, Canada, UK, WHO</span></a><h2>Data</h2><a href="/data/">Download the data<span>CSV, JSON and SQLite</span></a><a href="/api/">API<span>One JSON file per substance</span></a><a href="/whats-new/">What changed in the data<span>Rows added and removed in this release</span></a><a href="/changelog/">Changelog<span>What changed and when</span></a><a href="/glossary/">Glossary<span>Terms in plain language</span></a><h2>About</h2><a href="/how-to-use/">How to use this site<span>Where to look things up, in practice</span></a><a href="/about/">About and methodology<span>How pages are built, and their limits</span></a><a href="/corrections/">Corrections<span>Report an error</span></a><a href="/privacy/">Privacy<span>Analytics and cookie choices</span></a></div>
+
+<header class="vdn-hero "><div class="in"><p class="eyebrow"><a href="https://opensourcemed.info" target="_blank" rel="noopener">Open Source Medicine Foundation</a></p><h1>Exposome Navigator</h1><p class="lede direct-answer">Exposome Navigator is a searchable database of environmental chemical exposures: what each regulator allows, when the limit applies and what classifying bodies say about health effects, with the source cited for every number. It covers drinking-water limits from the US EPA, the EU, Health Canada, England&#x27;s regulations and the Drinking Water Inspectorate, and WHO; food-additive status on the EU Union list and in Great Britain, the US and Canada, with FAO/WHO JECFA acceptable daily intakes; and health classifications from IARC, the EU CLP Regulation, the US NTP and US EPA IRIS. Content is available under CC BY 4.0 unless otherwise noted (cited source documents keep their own terms), and the site is maintained by Open Source Medicine Foundation Inc.</p><p class="lede">Environmental chemical exposures, with the source for every number: what each regulator allows, when the limit applies, what classifying bodies say about health effects, and what is known about reducing exposure. Limits are reported as published, alongside a normalised value. Measured levels are counted from the publishers' result files or quoted from their reports. The one set of modelled figures, EPA's air-toxics estimates, is labelled as modelled and kept apart.</p><form role="search" action="/search/" method="get" data-search="1"><label for="home-search">Search a chemical, E-number, CAS number, family or jurisdiction</label><input id="home-search" name="q" type="search" placeholder="e.g. PFOA, E 171, aspartame, nitrate, Canada" autocomplete="off"><button type="submit">Search</button><div class="nav-search-results" hidden></div></form><p class="examples">Popular: <a href="/water/pfoa/">PFOA in drinking water</a> <a href="/water/arsenic/">Arsenic</a> <a href="/water/lead/">Lead</a> <a href="/additives/e171/">E 171 titanium dioxide</a> <a href="/additives/e951/">E 951 aspartame</a> <a href="/alpha-gal-syndrome/">Alpha-gal syndrome</a></p></div></header>
+<div class="site-meta-bar"><div class="in"><span>Data release v0.7.0 · sources accessed 23 November – 5 December 2026 · <a href="/changelog/">changelog</a></span><div class="vdn-tools" data-release="v0.7.0"></div></div></div>
+<main id="main" tabindex="-1">
+<h2 id="faq">Questions and answers</h2><div class="card"><dl class="facts"><dt>What is the exposome?</dt><dd><p>The exposome is the set of environmental exposures a person meets over a lifetime, and how they relate to health. This tool covers the regulatory side of it: published legal limits and authorisation status for chemicals in drinking water, food, pesticides and outdoor air.</p></dd><dt>Which jurisdictions are compared?</dt><dd><p>Drinking-water limits come from the US EPA, the EU Drinking Water Directive, Health Canada, the Drinking Water Inspectorate for England (and Wales) and the WHO guidelines. Food-additive status is on file for the EU, Great Britain, the United States and Canada, with acceptable daily intakes from FAO/WHO JECFA and EFSA.</p></dd><dt>Where do the numbers come from?</dt><dd><p>Every value was captured by pattern from a primary regulatory document (regulations, official guidelines and official databases), and each row on every page links to that document with the access date.</p></dd></dl><p class="muted small" style="margin-bottom:0">Answers are composed from the rows on this page by fixed rules; they state what is on file, not an assessment of risk. Missing data is stated as not on file.</p></div>
+<h2 class="sr-only">Coverage of this site</h2><ul class="vdn-stats"><li><a href="/drinking-water/"><b>101</b><span>drinking-water substances</span></a></li><li><a href="/food-additives/"><b>340</b><span>EU food additives</span></a></li><li><a href="/us-eu/"><b>44</b><span>US-side substances with no match on the EU additives list</span></a></li><li><a href="/pesticides/"><b>129</b><span>pesticides</span></a></li><li><a href="/policy/states/"><b>10</b><span>state-law provisions</span></a></li><li><a href="/policy/federal/"><b>48</b><span>federal documents</span></a></li><li><a href="/methods/"><b>2,421</b><span>sourced limit values</span></a></li><li><a href="/food-additives/"><b>1,240</b><span>authorisation records</span></a></li><li><a href="/health-effects/"><b>872</b><span>health classifications</span></a></li><li><a href="/health-effects/"><b>2,983</b><span>literature records linked</span></a></li><li><a href="/measured/"><b>2,429</b><span>measured-level summaries</span></a></li><li><a href="/biomonitoring/"><b>56</b><span>blood and urine records</span></a></li></ul>
+<h2 class="vdn-tier">Start here</h2>
+<nav class="vdn-tasks" aria-label="Start here">
+<a href="/drinking-water/" class="vdn-task k-water"><span class="k">Drinking water</span><span class="n">101 substances</span>
+<h2>What is allowed in tap water, and where?</h2>
+<p>Arsenic, lead, nitrate, disinfection by-products and PFAS: limits from the US EPA, EU, Health Canada, England's regulations and the DWI, and WHO, with the date each one applies.</p></a>
+<a href="/food-additives/" class="vdn-task k-food"><span class="k">Food additives</span><span class="n">340 E-numbers</span>
+<h2>Is this additive permitted, and what is its ADI?</h2>
+<p>Every entry on the EU Union list, with its status in the EU, Great Britain, the US and Canada, and the FAO/WHO JECFA acceptable daily intake.</p></a>
+</nav>
+<h2 class="vdn-tier">How much is actually found</h2>
+<nav class="vdn-tasks four" aria-label="Measured levels">
+<a href="/water-systems/" class="vdn-task k-water"><span class="k">Look up</span>
+<h2>What did my water system report for PFAS?</h2>
+<p>Enter a ZIP code or a system's name to see the results it reported to EPA under UCMR 5.</p></a>
+<a href="/measured/#water" class="vdn-task k-water"><span class="k">Measured levels</span>
+<h2>How often are PFAS found in US drinking water?</h2>
+<p>EPA's UCMR 5 monitoring of public water systems: how many results and systems were at or above the reporting level, and EPA's own comparison with the limits.</p></a>
+<a href="/measured/#food" class="vdn-task k-food"><span class="k">Measured levels</span>
+<h2>Which pesticide residues turn up in food?</h2>
+<p>USDA's Pesticide Data Program: samples analysed, residues detected and the highest found, food by food.</p></a>
+</nav>
+<h2 class="vdn-tier">Outdoor air</h2>
+<nav class="vdn-tasks" aria-label="Outdoor air">
+<a href="/air/" class="vdn-task k-method"><span class="k">Outdoor air</span>
+<h2>What are the US air quality standards, and what do monitors record?</h2>
+<p>PM2.5, ozone, nitrogen dioxide and four more: each standard quoted from the regulation with its averaging time, beside monitor annual means from EPA's Air Quality System.</p></a>
+</nav>
+<h2 class="vdn-tier">Policy questions</h2>
+<nav class="vdn-tasks four" aria-label="Policy questions">
+<a href="/us-eu/" class="vdn-task k-food"><span class="k">US and EU compared</span>
+<h2>What is on one additive list and not the other?</h2>
+<p>Substances in US regulations with no match on the EU list, and the reverse. “Not listed” is kept apart from “banned”.</p></a>
+<a href="/policy/states/" class="vdn-task k-data"><span class="k">State laws</span>
+<h2>What have states passed?</h2>
+<p>Food dyes, additives, warning labels and fluoride: the operative sentence and date, quoted from each law.</p></a>
+<a href="/policy/federal/" class="vdn-task k-method"><span class="k">Federal timeline</span>
+<h2>What have the FDA and EPA done?</h2>
+<p>Rules, proposed rules and announcements, each marked as what it is.</p></a>
+<a href="/claims/" class="vdn-task k-water"><span class="k">Claim checks</span>
+<h2>What do the records show?</h2>
+<p>Statements from the MAHA Report and a state warning label, set beside the records.</p></a>
+</nav>
+<h2 class="vdn-tier">Also in this release</h2>
+<nav class="vdn-tasks" aria-label="Also in this release">
+<a href="/pesticides/" class="vdn-task k-food"><span class="k">Pesticides</span><span class="n">129 substances</span>
+<h2>Is it approved in the EU, and what residue is allowed?</h2>
+<p>Glyphosate, atrazine, chlorpyrifos and every pesticide USDA detected in food in 2024 that the EU database lists under the same name: EU approval status, intake values and residue limits.</p></a>
+<a href="/children/" class="vdn-task k-water"><span class="k">Children's food</span>
+<h2>What limits apply to baby food and formula?</h2>
+<p>Lead, cadmium and arsenic: binding EU maximum levels and US FDA action levels, which are guidance.</p></a>
+</nav>
+<h2 class="vdn-tier">Explore the data</h2>
+<nav class="vdn-tasks four" aria-label="Explore the data">
+<a href="/health-effects/" class="vdn-task k-method"><span class="k">Health effects</span>
+<h2>What do classifying bodies and studies say?</h2>
+<p>IARC, EU CLP, NTP and US EPA IRIS classifications in their own words, plus the published literature on each substance.</p></a>
+<a href="/jurisdictions/" class="vdn-task k-data"><span class="k">Jurisdictions</span>
+<h2>What has each regulator set?</h2>
+<p>One page each for the US, EU, Canada, UK and the international bodies.</p></a>
+<a href="/families/" class="vdn-task k-water"><span class="k">Chemical families</span>
+<h2>Browse by family</h2>
+<p>PFAS, disinfection by-products, colours, sweeteners, preservatives and more.</p></a>
+<a href="/data/" class="vdn-task k-data"><span class="k">Data</span><span class="n">v0.7.0</span>
+<h2>Download the database</h2>
+<p>CSV, JSON and SQLite, with the source manifest and the gaps log.</p></a>
+</nav>
+<div class="wrap"><p class="small muted" style="margin-top:1.25rem">New to the site? See <a href="/how-to-use/">how to use it</a>. New to the terms? See the <a href="/glossary/">glossary</a>. How pages are built and what they cannot tell you: <a href="/about/">About and methodology</a>. What changed: <a href="/changelog/">changelog</a>.</p></div>
+<div class="wrap"><div class="note small" style="margin-top:.5rem">This release (v0.7.0) covers drinking water, food additives, pesticide limits and residues, contaminants in children's food, outdoor air standards, measured levels from three US monitoring programmes, and detection in blood and urine from NHANES.
+Workplace air, plastic food packaging and cosmetics are covered only as limits and list entries for substances already on file. Household products and dust/soil are planned. The policy pages are generated from the data and have not yet been reviewed by a person. <a href="/about/#limits">What this release does not cover</a>.</div></div>
+</main>
+<aside class="site-disclaimer" aria-label="About these pages">
+<p>These pages are prepared for informational purposes. They do not constitute medical or legal advice.</p>
+<p>Data are drawn from publicly available primary sources: regulations, official guidelines and official databases, each cited on the row it supports.</p>
+<p>Readers are encouraged to consult primary sources directly and discuss health decisions with a qualified professional.</p>
+<p>Content available under CC BY 4.0 unless otherwise noted; cited source documents keep their own terms.</p>
+</aside>
+<footer class="osmf-footer">
+  <div class="osmf-footer__inner">
+
+    <div class="osmf-footer__brand">
+      <a class="osmf-footer__org" href="https://opensourcemed.info/">
+        <img src="/assets/osmf-logo-footer.svg" alt="Open Source Medicine Foundation" width="186" height="56">
+      </a>
+      <p class="osmf-footer__mission">Open evidence infrastructure for medicine: free tools, with the source for every number.</p>
+      <a class="osmf-footer__cta" href="https://opensourcemed.substack.com/">Subscribe to the newsletter</a>
+    </div>
+
+    <nav aria-labelledby="osmf-f-projects">
+      <h2 class="osmf-footer__heading" id="osmf-f-projects">Projects</h2>
+      <ul class="osmf-footer__list">
+        <li><a href="https://vaccinedatanavigator.org/">Vaccine Data Navigator</a></li>
+        <li><a href="https://open-pv.org/">OpenPV</a></li>
+        <li><a href="/" aria-current="true">Exposome Navigator</a></li>
+        <li><a href="https://research.opensourcemed.info/">Research Tracker</a></li>
+        <li><span class="osmf-footer__soon">Persistome <small>in development</small></span></li>
+        <li><a href="https://pacvsresearchsummit.com/">PACVS Research Summit</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="osmf-f-foundation">
+      <h2 class="osmf-footer__heading" id="osmf-f-foundation">Foundation</h2>
+      <ul class="osmf-footer__list">
+        <li><a href="https://opensourcemed.info/team.html">About and team</a></li>
+        <li><a href="https://opensourcemed.info/governance.html">Governance</a></li>
+        <li><a href="https://opensourcemed.info/funders.html">For funders</a></li>
+        <li><a href="https://opensourcemed.info/support.html">Ways to help</a></li>
+        <li><a href="https://opensourcemed.info/contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="osmf-f-site">
+      <h2 class="osmf-footer__heading" id="osmf-f-site">This site</h2>
+      <ul class="osmf-footer__list">
+        <li><a href="/about/">About &amp; Methodology</a></li>
+        <li><a href="/glossary/">Glossary</a></li>
+        <li><a href="/changelog/">Changelog</a></li>
+        <li><a href="/data/">Download the data</a></li>
+        <li><a href="/privacy/">Privacy and cookie choices</a></li>
+        <li><a href="/corrections/">Report an error</a></li>
+        <li><a href="/feed.xml">RSS feed</a></li>
+        <li><a href="/how-to-use/">How to use this site</a></li>
+      </ul>
+    </nav>
+
+  </div>
+
+  <div class="osmf-footer__legal">
+    <div class="osmf-footer__legal-inner">
+      <div>
+        <p class="osmf-footer__data">Data release v0.7.0; sources accessed 23 November – 5 December 2026.</p>
+        <p><strong>Research information, not medical advice.</strong> Not affiliated with Open Medicine Foundation.</p>
+        <p>&copy; 2026 Open Source Medicine Foundation Inc., a Wyoming nonprofit corporation. 30 N Gould St # 56711, Sheridan, WY 82801. Donations are not tax-deductible.</p>
+      </div>
+      <ul class="osmf-footer__small">
+        <li><a href="https://opensourcemed.info/editorial-policy.html">Editorial policy</a></li>
+        <li><a href="https://opensourcemed.info/corrections.html">Corrections log</a></li>
+        <li><a href="https://creativecommons.org/licenses/by/4.0/" rel="license">Data licence: CC BY 4.0</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

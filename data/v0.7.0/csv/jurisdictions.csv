@@ -1,0 +1,14 @@
+code,name,type,iso_3166,parent,notes
+US,United States,country,US,,Federal level
+EU,European Union,bloc,,,EU-level instruments; Member State transposition not covered
+CA,Canada,country,CA,,Federal guidelines/lists
+GB,"Great Britain (England, Scotland, Wales)",country-part,GB,,FSA food additive list applies in GB; Northern Ireland follows EU rules for food additives
+GB-ENG,England,country-part,GB-ENG,GB,SI 2016/614 applies to England
+GB-EAW,England and Wales,country-part,,GB,Drinking Water Inspectorate remit; not an ISO 3166 code
+US-CA,California,US state,US-CA,US,State law; see actions table
+US-FL,Florida,US state,US-FL,US,State law; see actions table
+US-LA,Louisiana,US state,US-LA,US,State law; see actions table
+US-TX,Texas,US state,US-TX,US,State law; see actions table
+US-UT,Utah,US state,US-UT,US,State law; see actions table
+WHO,World Health Organization,international body,,,"Guidelines, non-binding"
+FAO-WHO,Joint FAO/WHO (JECFA / Codex),international body,,,JECFA evaluations underpin Codex standards

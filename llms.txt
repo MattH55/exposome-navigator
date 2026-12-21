@@ -1,0 +1,33 @@
+# Exposome Navigator
+
+Exposome Navigator is the Open Source Medicine Foundation's sourced database of regulatory
+exposure limits: drinking-water contaminant limits, food-additive authorisation status and
+acceptable daily intakes, pesticide approvals and residue limits, and outdoor air standards.
+Every value was captured from a primary regulatory document and is cited on the row it
+supports. Data release v0.7.0. Content CC BY 4.0.
+
+Section home: https://exposome.opensourcemed.info/
+Data download: https://exposome.opensourcemed.info/data/
+Full sitemap: https://exposome.opensourcemed.info/sitemap.xml
+
+## Hubs
+- Home: https://exposome.opensourcemed.info/
+- Food additives (384 substances): https://exposome.opensourcemed.info/food-additives/
+- Drinking water (101 substances): https://exposome.opensourcemed.info/drinking-water/
+- Outdoor air (5 pollutants): https://exposome.opensourcemed.info/air/
+- Pesticides (118): https://exposome.opensourcemed.info/pesticides/
+- Health classifications: https://exposome.opensourcemed.info/health-effects/
+- US and EU additive lists compared: https://exposome.opensourcemed.info/us-eu/
+- Lowest and highest limits in force: https://exposome.opensourcemed.info/compare/
+- Chemical families: https://exposome.opensourcemed.info/families/
+- Jurisdictions: https://exposome.opensourcemed.info/jurisdictions/
+
+## Substance pages
+- /additives/<slug>/ for each food additive (slug = E-number or US inventory slug)
+- /water/<slug>/ for each drinking-water contaminant
+- /air/<slug>/ for each outdoor air pollutant
+
+## Notes for agents
+- Every table row carries the instrument and a link to the primary source with an access date.
+- Absences are logged, not guessed: a missing row means the value is not on file in the sources used.
+- Nothing here is medical or legal advice; consult the cited primary documents.

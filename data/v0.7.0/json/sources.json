@@ -1,0 +1,58 @@
+[
+ {
+  "source_ref": "drinking_water",
+  "source_category": "Drinking water",
+  "product_or_medium_examples": "public water supply at the tap; private wells",
+  "exposure_route": "ingestion",
+  "notes": "Inhalation/dermal exposure during showering (e.g. trihalomethanes) is not covered by the limits captured here"
+ },
+ {
+  "source_ref": "food_additives",
+  "source_category": "Food: additives",
+  "product_or_medium_examples": "processed foods and beverages containing authorised additives",
+  "exposure_route": "ingestion",
+  "notes": "Universe = EU Union list (Annex II Part B of Regulation (EC) No 1333/2008), plus substances with their own section in 21 CFR Parts 73/74 Subpart A, 172 Subparts B, C, E, G, H, I, 180 Subpart B and 189 Subpart C, plus substances named in the US state laws captured in the actions table"
+ },
+ {
+  "source_ref": "pesticides",
+  "source_category": "Food: pesticide residues",
+  "product_or_medium_examples": "wheat, maize, soybeans, oats, apples, rice (fixed commodity set)",
+  "exposure_route": "ingestion",
+  "notes": "Universe = the 15 active substances in curation/chemicals_pesticides.csv plus every pesticide USDA detected in the latest PDP year that has one same-named record in the EU Pesticides Database; residue limits for six commodities only"
+ },
+ {
+  "source_ref": "air",
+  "source_category": "Outdoor air",
+  "product_or_medium_examples": "ambient air at regulatory monitoring sites",
+  "exposure_route": "inhalation",
+  "notes": "US national standards, EU limit values and WHO guidelines, with US monitored concentrations and EPA's modelled air-toxics risk for a few substances; indoor air is not covered"
+ },
+ {
+  "source_ref": "occupational",
+  "source_category": "Workplace air",
+  "product_or_medium_examples": "air breathed at work over a shift",
+  "exposure_route": "inhalation",
+  "notes": "US OSHA permissible exposure limits (Table Z-1) for substances already in the database; limits for workers, not the general public"
+ },
+ {
+  "source_ref": "food_contact",
+  "source_category": "Food packaging and food-contact materials",
+  "product_or_medium_examples": "plastic packaging, containers and kitchenware",
+  "exposure_route": "ingestion",
+  "notes": "EU Union list for plastic food-contact materials (Regulation 10/2011) for substances already in the database"
+ },
+ {
+  "source_ref": "cosmetics",
+  "source_category": "Personal care products",
+  "product_or_medium_examples": "cosmetic products",
+  "exposure_route": "dermal",
+  "notes": "Which annex of the EU Cosmetics Regulation lists a substance already in the database; concentrations in the entries are not extracted"
+ },
+ {
+  "source_ref": "childrens_food",
+  "source_category": "Food for infants and young children",
+  "product_or_medium_examples": "infant formula, baby food, infant cereals, juice",
+  "exposure_route": "ingestion",
+  "notes": "Contaminant limits for lead, cadmium and inorganic arsenic only"
+ }
+]

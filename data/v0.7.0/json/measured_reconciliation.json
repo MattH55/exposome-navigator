@@ -1,0 +1,1388 @@
+[
+ {
+  "programme": "UCMR 5",
+  "check": "11Cl-PF3OUdS: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66361 / 0 / 10307 / 0",
+  "found": "66361 / 0 / 10307 / 0",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "4:2 FTS: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66360 / 3 / 10307 / 3",
+  "found": "66360 / 3 / 10307 / 3",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "6:2 FTS: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66347 / 253 / 10307 / 183",
+  "found": "66347 / 253 / 10307 / 183",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "8:2 FTS: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66351 / 12 / 10307 / 10",
+  "found": "66351 / 12 / 10307 / 10",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "9Cl-PF3ONS: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66342 / 1 / 10307 / 1",
+  "found": "66342 / 1 / 10307 / 1",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "ADONA: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66360 / 4 / 10307 / 3",
+  "found": "66360 / 4 / 10307 / 3",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "NEtFOSAA: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66603 / 1 / 10309 / 1",
+  "found": "66603 / 1 / 10309 / 1",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "NFDHA: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66354 / 5 / 10307 / 4",
+  "found": "66354 / 5 / 10307 / 4",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "NMeFOSAA: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66604 / 2 / 10309 / 1",
+  "found": "66604 / 2 / 10309 / 1",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "PFBA: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66355 / 5463 / 10307 / 1935",
+  "found": "66355 / 5463 / 10307 / 1935",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "PFDA: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66359 / 31 / 10307 / 17",
+  "found": "66359 / 31 / 10307 / 17",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "PFDoA: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66350 / 4 / 10307 / 4",
+  "found": "66350 / 4 / 10307 / 4",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "PFEESA: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66360 / 0 / 10307 / 0",
+  "found": "66360 / 0 / 10307 / 0",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "PFHpA: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66360 / 1514 / 10307 / 555",
+  "found": "66360 / 1514 / 10307 / 555",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "PFHpS: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66360 / 6 / 10307 / 5",
+  "found": "66360 / 6 / 10307 / 5",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "PFHxA: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66356 / 6060 / 10307 / 1807",
+  "found": "66356 / 6060 / 10307 / 1807",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "PFMBA: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66360 / 2 / 10307 / 1",
+  "found": "66360 / 2 / 10307 / 1",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "PFMPA: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66360 / 3 / 10307 / 2",
+  "found": "66360 / 3 / 10307 / 2",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "PFPeA: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66342 / 7040 / 10307 / 2066",
+  "found": "66342 / 7040 / 10307 / 2066",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "PFPeS: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66360 / 99 / 10307 / 50",
+  "found": "66360 / 99 / 10307 / 50",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "PFTA: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66604 / 0 / 10309 / 0",
+  "found": "66604 / 0 / 10309 / 0",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "PFTrDA: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66603 / 0 / 10309 / 0",
+  "found": "66603 / 0 / 10309 / 0",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "PFUnA: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66357 / 12 / 10307 / 6",
+  "found": "66357 / 12 / 10307 / 6",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "lithium: results, results at or above MRL, systems, systems at or above MRL (EPA Data Summary Table 3)",
+  "expected": "66675 / 18939 / 10313 / 3773",
+  "found": "66675 / 18939 / 10313 / 3773",
+  "ok": "yes"
+ },
+ {
+  "programme": "UCMR 5",
+  "check": "contaminants compared with EPA Table 3",
+  "expected": "at least 20",
+  "found": "24",
+  "ok": "yes"
+ },
+ {
+  "programme": "USDA Pesticide Data Program, calendar year 2024",
+  "check": "result lines with the 16 fields of the data dictionary",
+  "expected": "0 malformed",
+  "found": "0",
+  "ok": "yes"
+ },
+ {
+  "programme": "USDA Pesticide Data Program, calendar year 2024",
+  "check": "analytical result records (count printed in the PDP data dictionary)",
+  "expected": "2872073",
+  "found": "2872073",
+  "ok": "yes"
+ },
+ {
+  "programme": "USDA Pesticide Data Program, calendar year 2024",
+  "check": "sample records (count printed in the PDP data dictionary)",
+  "expected": "9872",
+  "found": "9872",
+  "ok": "yes"
+ },
+ {
+  "programme": "USDA Pesticide Data Program, calendar year 2024",
+  "check": "results per pesticide code for all 618 codes (reference table 'Pest Code')",
+  "expected": "all equal",
+  "found": "all equal",
+  "ok": "yes"
+ },
+ {
+  "programme": "USDA Pesticide Data Program, calendar year 2024",
+  "check": "samples per commodity for all 19 commodities (reference table 'Commodity')",
+  "expected": "all equal",
+  "found": "all equal",
+  "ok": "yes"
+ },
+ {
+  "programme": "FDA Total Diet Study, fiscal years 2018–2020 (elements)",
+  "check": "samples, detects, non-detects and highest value for every food and element pair in FDA's summary table (6449 pairs)",
+  "expected": "all equal",
+  "found": "all equal",
+  "ok": "yes"
+ },
+ {
+  "programme": "FDA Total Diet Study, fiscal years 2018–2020 (elements)",
+  "check": "pairs in FDA's summary table",
+  "expected": "at least 6,000",
+  "found": "6449",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "BROMATE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 23298 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "CHLORITE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 87995 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "1,1,1-TRICHLOROETHANE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 491411 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "1,1,2-TRICHLOROETHANE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 482294 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "1,1-DICHLOROETHYLENE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 508764 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "1,2,4-TRICHLOROBENZENE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 480039 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "1,2-DICHLOROETHANE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 493514 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "1,2-DICHLOROPROPANE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 481065 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "2,3,7,8-TCDD: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 38934 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "2,4,5-TP: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 187025 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "2,4-D: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 191658 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "ALACHLOR: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 215965 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "ARSENIC: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 452852 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "ATRAZINE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 225827 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "BARIUM: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 232216 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "BENZENE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 487631 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "BENZO(A)PYRENE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 190003 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "CADMIUM: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 230098 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "CARBOFURAN: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 176608 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "CARBON TETRACHLORIDE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 510599 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "CHLORDANE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 189512 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "CHROMIUM: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 238413 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "CIS-1,2-DICHLOROETHYLENE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 495228 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "CYANIDE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 163373 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "DALAPON: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 232471 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "DI(2-ETHYLHEXYL) ADIPATE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 192447 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "DI(2-ETHYLHEXYL) PHTHALATE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 202419 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "DICHLOROMETHANE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 487166 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "DINOSEB: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 186403 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "DIQUAT: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 110637 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "ENDOTHALL: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 98015 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "ENDRIN: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 192869 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "ETHYLBENZENE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 487555 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "ETHYLENE DIBROMIDE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 243161 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "FLUORIDE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 435466 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "GLYPHOSATE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 105084 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "HEPTACHLOR: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 193927 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "HEPTACHLOR EPOXIDE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 193623 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "HEXACHLOROBENZENE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 195150 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "HEXACHLOROCYCLOPENTADIENE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 196236 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "LEAD: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 1552995 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "MERCURY: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 226418 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "METHOXYCHLOR: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 196131 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "NITRATE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 1404609 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "NITRITE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 512234 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "O-DICHLOROBENZENE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 480075 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "OXAMYL: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 175728 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "PENTACHLOROPHENOL: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 201636 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "PICLORAM: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 188833 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "SELENIUM: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 232598 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "SIMAZINE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 220013 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "STYRENE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 479601 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "TETRACHLOROETHYLENE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 544460 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "TOLUENE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 488192 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "TOXAPHENE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 183765 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "TRANS-1,2-DICHLOROETHYLENE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 488716 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "TRICHLOROETHYLENE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 540777 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "VINYL CHLORIDE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 482672 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "BROMODICHLOROMETHANE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 977561 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "BROMOFORM: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 976412 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "CHLOROFORM: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 981289 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "DIBROMOCHLOROMETHANE: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 981059 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "TTHM: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 1089557 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "DICHLOROACETIC ACID: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 721017 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "TOTAL HALOACETIC ACIDS (HAA5): results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 1005235 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Six-Year Review 4 compliance monitoring data (2012–2019)",
+  "check": "TRICHLOROACETIC ACID: results flagged as detects carry a number and a unit this project can read (no publisher total exists for these files)",
+  "expected": "fewer than 1 in 1,000 unreadable",
+  "found": "0 of 720706 results unreadable",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2015",
+  "check": "PM25 Annual 2024: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1030 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2015",
+  "check": "PM25 24-hour 2024: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1030 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2015",
+  "check": "PM10 24-hour 2006: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 702 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2015",
+  "check": "Ozone 8-hour 2015: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1238 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2015",
+  "check": "NO2 Annual 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 406 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2015",
+  "check": "NO2 1-hour 2010: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 347 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2015",
+  "check": "SO2 1-hour 2010: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 391 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2015",
+  "check": "CO 8-hour 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 317 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2015",
+  "check": "CO 1-hour 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 317 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2015",
+  "check": "Lead 3-Month 2009: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 175 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2016",
+  "check": "PM25 Annual 2024: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1049 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2016",
+  "check": "PM25 24-hour 2024: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1049 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2016",
+  "check": "PM10 24-hour 2006: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 701 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2016",
+  "check": "Ozone 8-hour 2015: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1254 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2016",
+  "check": "NO2 Annual 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 412 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2016",
+  "check": "NO2 1-hour 2010: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 359 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2016",
+  "check": "SO2 1-hour 2010: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 389 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2016",
+  "check": "CO 8-hour 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 317 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2016",
+  "check": "CO 1-hour 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 317 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2016",
+  "check": "Lead 3-Month 2009: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 177 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2017",
+  "check": "PM25 Annual 2024: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1068 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2017",
+  "check": "PM25 24-hour 2024: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1068 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2017",
+  "check": "PM10 24-hour 2006: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 688 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2017",
+  "check": "Ozone 8-hour 2015: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1264 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2017",
+  "check": "NO2 Annual 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 416 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2017",
+  "check": "NO2 1-hour 2010: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 351 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2017",
+  "check": "SO2 1-hour 2010: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 435 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2017",
+  "check": "CO 8-hour 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 305 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2017",
+  "check": "CO 1-hour 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 305 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2017",
+  "check": "Lead 3-Month 2009: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 161 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2018",
+  "check": "PM25 Annual 2024: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1116 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2018",
+  "check": "PM25 24-hour 2024: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1116 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2018",
+  "check": "PM10 24-hour 2006: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 674 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2018",
+  "check": "Ozone 8-hour 2015: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1222 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2018",
+  "check": "NO2 Annual 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 408 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2018",
+  "check": "NO2 1-hour 2010: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 355 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2018",
+  "check": "SO2 1-hour 2010: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 407 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2018",
+  "check": "CO 8-hour 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 295 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2018",
+  "check": "CO 1-hour 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 295 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2018",
+  "check": "Lead 3-Month 2009: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 145 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2019",
+  "check": "PM25 Annual 2024: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1230 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2019",
+  "check": "PM25 24-hour 2024: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1230 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2019",
+  "check": "PM10 24-hour 2006: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 645 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2019",
+  "check": "Ozone 8-hour 2015: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1201 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2019",
+  "check": "NO2 Annual 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 410 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2019",
+  "check": "NO2 1-hour 2010: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 345 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2019",
+  "check": "SO2 1-hour 2010: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 426 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2019",
+  "check": "CO 8-hour 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 281 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2019",
+  "check": "CO 1-hour 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 281 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2019",
+  "check": "Lead 3-Month 2009: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 137 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2020",
+  "check": "PM25 Annual 2024: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1180 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2020",
+  "check": "PM25 24-hour 2024: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1180 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2020",
+  "check": "PM10 24-hour 2006: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 588 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2020",
+  "check": "Ozone 8-hour 2015: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1230 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2020",
+  "check": "NO2 Annual 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 430 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2020",
+  "check": "NO2 1-hour 2010: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 380 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2020",
+  "check": "SO2 1-hour 2010: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 404 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2020",
+  "check": "CO 8-hour 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 263 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2020",
+  "check": "CO 1-hour 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 263 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2020",
+  "check": "Lead 3-Month 2009: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 100 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2021",
+  "check": "PM25 Annual 2024: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1314 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2021",
+  "check": "PM25 24-hour 2024: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1314 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2021",
+  "check": "PM10 24-hour 2006: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 570 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2021",
+  "check": "Ozone 8-hour 2015: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1233 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2021",
+  "check": "NO2 Annual 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 417 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2021",
+  "check": "NO2 1-hour 2010: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 363 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2021",
+  "check": "SO2 1-hour 2010: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 378 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2021",
+  "check": "CO 8-hour 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 268 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2021",
+  "check": "CO 1-hour 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 268 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2021",
+  "check": "Lead 3-Month 2009: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 123 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2022",
+  "check": "PM25 Annual 2024: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1406 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2022",
+  "check": "PM25 24-hour 2024: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1406 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2022",
+  "check": "PM10 24-hour 2006: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 589 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2022",
+  "check": "Ozone 8-hour 2015: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1214 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2022",
+  "check": "NO2 Annual 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 417 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2022",
+  "check": "NO2 1-hour 2010: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 375 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2022",
+  "check": "SO2 1-hour 2010: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 377 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2022",
+  "check": "CO 8-hour 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 252 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2022",
+  "check": "CO 1-hour 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 252 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2022",
+  "check": "Lead 3-Month 2009: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 116 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2023",
+  "check": "PM25 Annual 2024: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1157 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2023",
+  "check": "PM25 24-hour 2024: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1157 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2023",
+  "check": "PM10 24-hour 2006: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 544 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2023",
+  "check": "Ozone 8-hour 2015: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1211 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2023",
+  "check": "NO2 Annual 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 420 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2023",
+  "check": "NO2 1-hour 2010: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 361 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2023",
+  "check": "SO2 1-hour 2010: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 360 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2023",
+  "check": "CO 8-hour 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 248 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2023",
+  "check": "CO 1-hour 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 248 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2023",
+  "check": "Lead 3-Month 2009: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 111 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2024",
+  "check": "PM25 Annual 2024: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1211 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2024",
+  "check": "PM25 24-hour 2024: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1211 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2024",
+  "check": "PM10 24-hour 2006: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 574 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2024",
+  "check": "Ozone 8-hour 2015: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 1187 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2024",
+  "check": "NO2 Annual 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 411 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2024",
+  "check": "NO2 1-hour 2010: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 361 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2024",
+  "check": "SO2 1-hour 2010: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 334 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2024",
+  "check": "CO 8-hour 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 237 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2024",
+  "check": "CO 1-hour 1971: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 237 rows",
+  "ok": "yes"
+ },
+ {
+  "programme": "US EPA Air Quality System, annual summary by monitor, 2024",
+  "check": "Lead 3-Month 2009: one row per monitor after filtering (no publisher total exists for this file)",
+  "expected": "0 duplicates",
+  "found": "0 duplicates among 96 rows",
+  "ok": "yes"
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "code": "US",
+  "name": "United States",
+  "type": "country",
+  "iso_3166": "US",
+  "parent": "",
+  "notes": "Federal level"
+ },
+ {
+  "code": "EU",
+  "name": "European Union",
+  "type": "bloc",
+  "iso_3166": "",
+  "parent": "",
+  "notes": "EU-level instruments; Member State transposition not covered"
+ },
+ {
+  "code": "CA",
+  "name": "Canada",
+  "type": "country",
+  "iso_3166": "CA",
+  "parent": "",
+  "notes": "Federal guidelines/lists"
+ },
+ {
+  "code": "GB",
+  "name": "Great Britain (England, Scotland, Wales)",
+  "type": "country-part",
+  "iso_3166": "GB",
+  "parent": "",
+  "notes": "FSA food additive list applies in GB; Northern Ireland follows EU rules for food additives"
+ },
+ {
+  "code": "GB-ENG",
+  "name": "England",
+  "type": "country-part",
+  "iso_3166": "GB-ENG",
+  "parent": "GB",
+  "notes": "SI 2016/614 applies to England"
+ },
+ {
+  "code": "GB-EAW",
+  "name": "England and Wales",
+  "type": "country-part",
+  "iso_3166": "",
+  "parent": "GB",
+  "notes": "Drinking Water Inspectorate remit; not an ISO 3166 code"
+ },
+ {
+  "code": "US-CA",
+  "name": "California",
+  "type": "US state",
+  "iso_3166": "US-CA",
+  "parent": "US",
+  "notes": "State law; see actions table"
+ },
+ {
+  "code": "US-FL",
+  "name": "Florida",
+  "type": "US state",
+  "iso_3166": "US-FL",
+  "parent": "US",
+  "notes": "State law; see actions table"
+ },
+ {
+  "code": "US-LA",
+  "name": "Louisiana",
+  "type": "US state",
+  "iso_3166": "US-LA",
+  "parent": "US",
+  "notes": "State law; see actions table"
+ },
+ {
+  "code": "US-TX",
+  "name": "Texas",
+  "type": "US state",
+  "iso_3166": "US-TX",
+  "parent": "US",
+  "notes": "State law; see actions table"
+ },
+ {
+  "code": "US-UT",
+  "name": "Utah",
+  "type": "US state",
+  "iso_3166": "US-UT",
+  "parent": "US",
+  "notes": "State law; see actions table"
+ },
+ {
+  "code": "WHO",
+  "name": "World Health Organization",
+  "type": "international body",
+  "iso_3166": "",
+  "parent": "",
+  "notes": "Guidelines, non-binding"
+ },
+ {
+  "code": "FAO-WHO",
+  "name": "Joint FAO/WHO (JECFA / Codex)",
+  "type": "international body",
+  "iso_3166": "",
+  "parent": "",
+  "notes": "JECFA evaluations underpin Codex standards"
+ }
+]
